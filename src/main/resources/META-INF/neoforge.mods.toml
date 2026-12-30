@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="localmobcap"
+version="1.0.0"
+displayName="Local Mob Cap"
+authors="Morkva"
+description='''Server-side per-entity mob limits with automatic registry discovery.'''
+[[dependencies.localmobcap]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="SERVER"
+[[dependencies.localmobcap]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="SERVER"
